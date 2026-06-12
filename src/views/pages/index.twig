@@ -1,14 +1,65 @@
 {#
-| Variable         | Type       | Description                                                         |
-|------------------|------------|---------------------------------------------------------------------|
-| page             | object     |                                                                     |
-| page.title       | string     | *could be html                                                      |
-| page.slug        | string     | ex: "cat.show"                                                      |
+| Variable       | Type     | Description
+|----------------|----------|-------------------------------
+| page           | object   |
+| page.title     | string   | *could be html
+| page.slug      | string   | ex: "cat.show"
 #}
+
 {% extends "layouts.master" %}
+
 {% block content %}
-    {% component home %}
+
+  <section class="ck-hero">
+    <div class="ck-hero__cloud ck-hero__cloud--one"></div>
+    <div class="ck-hero__cloud ck-hero__cloud--two"></div>
+    <div class="ck-hero__glow"></div>
+
+    <div class="container">
+      <div class="ck-hero__inner ck-glass">
+        <div class="ck-hero__content">
+          <span class="ck-hero__badge">
+            منتجات ناعمة لطفلك بحب
+          </span>
+
+          <h1 class="ck-hero__title">
+            عالم طفلك<br>
+            بكل حب وراحة
+          </h1>
+
+          <p class="ck-hero__text">
+            منتجات آمنة، ناعمة، ومختارة بعناية لتمنح طفلك الراحة والجمال في كل لحظة.
+          </p>
+
+          <div class="ck-hero__actions">
+            <a href="#products" class="ck-btn-primary">
+              تسوق الآن
+            </a>
+
+            <a href="#categories" class="ck-btn-glass">
+              استكشف الفئات
+            </a>
+          </div>
+        </div>
+
+        <div class="ck-hero__visual">
+          <div class="ck-hero__circle">
+            <div class="ck-hero__toy">🧸</div>
+          </div>
+
+          <div class="ck-hero__mini-card ck-glass">
+            <span>شحن سريع</span>
+            <strong>داخل المملكة</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {% component home %}
+
 {% endblock %}
+
 {% block scripts %}
-    <script defer src="{{ 'home.js' | asset }}"></script>
+  <script defer src="{{ 'home.js' | asset }}"></script>
 {% endblock %}

@@ -1,10 +1,10 @@
 {
     "name": {
-        "ar": "رائد",
-        "en": "Theme Raed"
-    },
-    "repository": "https://github.com/SallaApp/theme-raed",
-    "author_email": "support@salla.sa",
+  "ar": "كلاودي كيدز",
+  "en": "Cloudy Kids Store"
+},
+"repository": "https://github.com/Nim-Ui-Ux/njm-cloudy-kids-store",
+"author_email": "alodeib@gmail.com",
     "features": [
         "mega-menu",
         "fonts",
